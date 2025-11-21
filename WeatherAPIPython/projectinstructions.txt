@@ -1,0 +1,168 @@
+A.   Create your subgroup and project by logging into GitLab using the "WGU GitLab" web link by doing the following:
+
+
+Note: Refer to the attached "WGU GitLab Instructions."
+
+
+
+1.  Clone the project to the IDE.
+
+2.  Commit with a message and push when you complete each of the parts C1-C6.
+
+
+
+Note: You may commit and push whenever you want to back up your changes, even if a task is not complete.
+
+
+
+3.  Comment your code for each of the parts C1-C6 completed using best practices and include a screenshot of the repository branch history retrieved from your repository that includes the commit messages, comments, and dates.
+
+
+
+Note: Wait until you have completed all the parts C1-C6 before you create your screenshot of the repository branch history.
+
+
+
+B.  Create a README file (e.g., .md or .txt) that includes notes describing the commands, inputs, and outputs needed to run your program.
+
+
+
+C.  Create a Python project in the IDE by doing the following:
+
+1.  Create a class with the following instance variables for your chosen location and date:
+
+•   location latitude
+
+•   location longitude
+
+•   month
+
+•   day of month
+
+•   year
+
+•   five-year average temperature on chosen date
+
+•   five-year minimum temperature on chosen date
+
+•   five-year maximum temperature on chosen date
+
+•   five-year average wind speed on chosen date
+
+•   five-year minimum wind speed on chosen date
+
+•   five-year maximum wind speed on chosen date
+
+•   five-year sum precipitation on chosen
+
+•   five-year minimum precipitation on chosen date
+
+•   five-year maximum precipitation on chosen date
+
+
+
+2.  Write a method for each of the following daily weather variables using the "Weather API" web link to pull data for your chosen location and date for the most recent five years.
+
+•   mean temperature in Fahrenheit
+
+•   maximum wind speed in miles per hour (mph)
+
+•   precipitation sum in inches
+
+
+
+3.  Create a main.py file type and, within the file, create an instance of the class in part C1 to call the methods used in part C2 for the daily weather variables.
+
+
+
+4.  Write a second class that creates a table in SQLite using the SQLAlchemy ORM module. Include a field for each of the following instance variables in the table:
+
+•   primary key
+
+•   location latitude
+
+•   location longitude
+
+•   month
+
+•   day of month
+
+•   year
+
+•   five-year average temperature on chosen date
+
+•   five-year minimum temperature on chosen date
+
+•   five-year maximum temperature on chosen date
+
+•   five-year average wind speed on chosen date
+
+•   five-year minimum wind speed on chosen date
+
+•   five-year maximum wind speed on chosen date
+
+•   five-year sum precipitation on chosen date
+
+•   five-year minimum precipitation on chosen date
+
+•   five-year maximum precipitation on chosen date
+
+
+
+5   Populate the table created in part C4 with the weather data for your chosen location and date.
+
+
+
+6.  Write a method that queries the table you created in SQLite and retrieves the data you stored in part C5. Include a screenshot that shows the formatted version of the data on the screen for your chosen location and date. The screenshot must be clear and show the full view of your screen, including the date and time.
+
+
+
+D.   Create a unit test file named test.py that executes three tests run against your code. Include a screenshot that shows that all tests were successfully run.
+
+
+
+E.   Create a requirements.txt file that lists the packages and modules required to run your program, including the required versions of those packages and modules.
+
+
+
+F.  Export your project from the IDE and submit as a ZIP file. 
+
+
+
+      Note: You will submit the ZIP file along with a screenshot of the repository branch history file, the URL to the Git repository, the requirements .txt file, the README file, and your screenshots from parts C6 and D.
+
+
+
+G. Present your functional program by doing the following:
+
+1.  Record a walk-through of your program appropriate for an audience of peers with technical knowledge using Panopto. Record yourself describing your program. Your recording should capture both you and your functioning program. Your presentation should also demonstrate appropriate communication skills for your audience, including a professional appearance.
+
+
+
+2.  Demonstrate the following in your recorded walk-through:
+
+•    the program meets the requirements of the scenario
+
+•    a walk-through of the Python code
+
+•   a live demonstration showing the program successfully operating and returning the correct data for your chosen location and date
+
+
+
+Note: The audiovisual recording should feature you visibly presenting the material (i.e., not in voiceover or embedded video) and should simultaneously capture both you and your multimedia presentation.
+
+
+
+Note: For instructions on how to access and use Panopto, use the "Panopto How-To Videos" web link provided below. To access Panopto's website, navigate to the web link titled "Panopto Access" and then choose to log in using the “WGU” option. If prompted, log in using your WGU student portal credentials, and then it will forward you to Panopto’s website.
+
+
+
+To submit your recording, upload it to the Panopto drop box titled “Scripting and Programming – Applications – JGN1 | D493 (Student Creators)”. Once the recording has been uploaded and processed in Panopto's system, retrieve the URL of the recording from Panopto and copy and paste it into the Links option. Upload the remaining task requirements using the Attachments option.
+
+
+
+H.  Acknowledge sources, using in-text citations and references, for content that is quoted, paraphrased, or summarized.
+
+
+
+I.  Demonstrate professional communication in the content and presentation of your submission.

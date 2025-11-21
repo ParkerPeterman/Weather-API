@@ -1,0 +1,4 @@
+Requirements
+Python 3.14.0
+Requests 2.32.5
+SQLAlchemy 2.0.44
